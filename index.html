@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chat PDF</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f5f7fb;
+        color: #172033;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+      }
+
+      main {
+        width: min(720px, calc(100% - 40px));
+        padding: 40px;
+        background: #ffffff;
+        border: 1px solid #d9e0ec;
+        border-radius: 8px;
+        box-shadow: 0 18px 50px rgba(23, 32, 51, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2rem, 5vw, 3rem);
+        line-height: 1.05;
+      }
+
+      p {
+        margin: 0 0 14px;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      code {
+        padding: 2px 6px;
+        border-radius: 4px;
+        background: #edf1f7;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          background: #101624;
+          color: #eef3fb;
+        }
+
+        main {
+          background: #172033;
+          border-color: #2b3851;
+          box-shadow: none;
+        }
+
+        code {
+          background: #26334a;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Chat PDF</h1>
+      <p>This repository contains a Streamlit app for chatting with uploaded PDF files.</p>
+      <p>Netlify is configured to publish this static page from the repository root so deploys no longer fail because of the missing <code>AI Chat bot</code> directory.</p>
+      <p>Run the Python app with <code>streamlit run "LLM PDF/app.py"</code> in an environment that supports long-running Python web servers.</p>
+    </main>
+  </body>
+</html>
