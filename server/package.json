@@ -1,0 +1,19 @@
+{
+  "name": "pdf-rag-chat-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend for the Multi-Document RAG Chat assistant",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "natural": "^7.0.6",
+    "pdf-parse": "^1.1.1"
+  }
+}
